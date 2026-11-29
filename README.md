@@ -62,4 +62,4 @@ pnpm typecheck
 
 ## License
 
-[MIT](https://opensource.org/licenses/MIT) © Guany
+[MIT](https://opensource.org/licenses/MIT) © tlyboy

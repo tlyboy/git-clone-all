@@ -13,7 +13,7 @@
     "url": "https://github.com/tlyboy/git-clone-all/issues"
   },
   "license": "MIT",
-  "author": "Guany",
+  "author": "tlyboy",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tlyboy/git-clone-all.git"
@@ -25,13 +25,17 @@
     "dist"
   ],
   "type": "module",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
   "scripts": {
     "build": "tsdown",
     "dev": "tsdown --watch",
     "start": "node dist/cli.mjs",
     "lint": "oxlint",
-    "format": "oxfmt",
-    "format:check": "oxfmt --check",
+    "format": "oxfmt .",
+    "format:check": "oxfmt --check .",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm build"
   },
