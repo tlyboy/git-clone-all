@@ -1,7 +1,7 @@
 {
   "name": "git-clone-all",
   "version": "3.0.0",
-  "description": "Git clone all repositories of a GitHub user",
+  "description": "Git clone all repositories of a GitHub user or organization",
   "keywords": [
     "npm",
     "pnpm",
@@ -37,7 +37,9 @@
     "format": "oxfmt .",
     "format:check": "oxfmt --check .",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "pnpm build"
+    "prepublishOnly": "pnpm build",
+    "release": "bumpp",
+    "test": "vitest"
   },
   "dependencies": {
     "@tlyboy/message": "^4.0.0",
@@ -45,10 +47,12 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "bumpp": "^12.3.0",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tsdown": "^0.23.7",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.13"
