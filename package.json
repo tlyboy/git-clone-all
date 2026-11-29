@@ -19,7 +19,7 @@
     "url": "git+https://github.com/tlyboy/git-clone-all.git"
   },
   "bin": {
-    "git-clone-all": "./dist/cli.mjs"
+    "git-clone-all": "dist/cli.mjs"
   },
   "files": [
     "dist"
