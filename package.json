@@ -1,7 +1,7 @@
 {
   "name": "git-clone-all",
   "version": "3.0.0",
-  "description": "Git clone all repositories of a GitHub user or organization",
+  "description": "📦 Clone all public repositories of a GitHub user or organization",
   "keywords": [
     "npm",
     "pnpm",

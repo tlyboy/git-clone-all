@@ -29,7 +29,7 @@ npx git-clone-all <username>
 ```text
 Usage: git-clone-all [options] <username>
 
-Git clone all repositories of a GitHub user or organization
+📦 Clone all public repositories of a GitHub user or organization
 
 Arguments:
   username               GitHub user or organization
