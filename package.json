@@ -1,0 +1,53 @@
+{
+  "name": "git-clone-all",
+  "version": "3.0.0",
+  "description": "Git clone all repositories of a GitHub user",
+  "keywords": [
+    "npm",
+    "pnpm",
+    "registry-manager",
+    "yarn"
+  ],
+  "homepage": "https://github.com/tlyboy/git-clone-all#readme",
+  "bugs": {
+    "url": "https://github.com/tlyboy/git-clone-all/issues"
+  },
+  "license": "MIT",
+  "author": "Guany",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tlyboy/git-clone-all.git"
+  },
+  "bin": {
+    "git-clone-all": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "start": "node dist/cli.mjs",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@tlyboy/message": "^4.0.0",
+    "commander": "^15.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "tsdown": "^0.23.7",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "packageManager": "pnpm@12.23.0"
+}
