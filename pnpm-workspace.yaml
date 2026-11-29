@@ -1,2 +1,6 @@
 allowBuilds:
   esbuild: true
+
+# Our own packages are trusted, so new releases skip the minimum release age.
+minimumReleaseAgeExclude:
+  - '@tlyboy/*'
